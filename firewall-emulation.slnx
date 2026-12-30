@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/firewall-emulation.common/firewall-emulation.common.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/firewall-emulation.common.tests/firewall-emulation.common.tests.csproj" />
+  </Folder>
+</Solution>
